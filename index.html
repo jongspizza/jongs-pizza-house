@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jong’s Pizza House, Infanta, Quezon</title>
+<meta name="description" content="Handmade pizza, calzones, pasta and party trays by Chef Jong in Barangay Bacong, Infanta, Quezon. Dine in, take out or delivery.">
+<meta name="theme-color" content="#cf1f1a">
+<meta property="og:title" content="Jong’s Pizza House, Infanta">
+<meta property="og:description" content="Handmade pizza from 8 slices to 120. Dine in, take out or delivery.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jongspizza.github.io/jongs-pizza-house/">
+<meta property="og:image" content="https://jongspizza.github.io/jongs-pizza-house/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://jongspizza.github.io/jongs-pizza-house/">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- Sofia Sans has no peso sign, so these two load only that one character -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5,900&text=%E2%82%B1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&text=%E2%82%B1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-brand" href="#top" aria-label="Jong’s Pizza House, top of page"><img src="assets/logo.webp" alt="" width="64" height="64"></a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#party">Party trays</a>
+    <a href="#visit">Find us</a>
+  </nav>
+  <a class="btn btn-yellow" href="#order">Order</a>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1><span class="line"><span><span id="count">120</span> slices.</span></span> <span class="line"><span>One pizza.</span></span></h1>
+    <p class="hero-sub">Handmade by Chef Jong in Infanta, Quezon. Pick a size and watch the tray get cut.</p>
+    <fieldset class="sizes">
+      <legend class="sr">Pizza size</legend>
+      <label><input type="radio" name="size" value="small"><span><b>Small</b><i>₱250</i></span></label>
+      <label><input type="radio" name="size" value="family"><span><b>Family</b><i>₱420</i></span></label>
+      <label><input type="radio" name="size" value="tropa"><span><b>Tropa</b><i>₱520</i></span></label>
+      <label><input type="radio" name="size" value="xl"><span><b>XL</b><i>₱1,350</i></span></label>
+      <label><input type="radio" name="size" value="party" checked><span><b>Party</b><i>₱1,900</i></span></label>
+    </fieldset>
+    <div class="hero-buy">
+      <a class="btn btn-yellow btn-big" href="#order" id="heroOrder">Order a Party pizza</a>
+    </div>
+    <p class="sr" role="status" id="sizeStatus"></p>
+  </div>
+  <div class="tray-stage">
+    <div class="tray" id="tray" role="img" aria-label="A large rectangular Jong’s pizza with several flavors, cut into square slices"></div>
+    <div class="burst" id="burst">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,0.0 56.7,7.5 65.5,2.4 69.5,11.7 79.4,9.5 80.4,19.6 90.5,20.6 88.3,30.5 97.6,34.5 92.5,43.3 100.0,50.0 92.5,56.7 97.6,65.5 88.3,69.5 90.5,79.4 80.4,80.4 79.4,90.5 69.5,88.3 65.5,97.6 56.7,92.5 50.0,100.0 43.3,92.5 34.5,97.6 30.5,88.3 20.6,90.5 19.6,80.4 9.5,79.4 11.7,69.5 2.4,65.5 7.5,56.7 0.0,50.0 7.5,43.3 2.4,34.5 11.7,30.5 9.5,20.6 19.6,19.6 20.6,9.5 30.5,11.7 34.5,2.4 43.3,7.5"/></svg>
+      <p><span id="burstName">Party</span> <b id="heroPrice">₱1,900</b></p>
+    </div>
+  </div>
+</section>
+
+<div class="strip" id="strip">
+  <ul class="strip-list" aria-label="Some of our flavors">
+    <li>Creamy Spinach</li>
+    <li>Hawaiian with a Twist</li>
+    <li>BBQ Popcorn Chicken</li>
+    <li>Jong’s Supreme Overload</li>
+    <li>Scampi Shrimp and Tomatoes</li>
+    <li>All Meat</li>
+    <li>Bacon and Onion</li>
+    <li>Pepperoni and Cream Cheese</li>
+    <li>LJ’s Vegetables Choice</li>
+    <li>Tomato and Basil</li>
+  </ul>
+</div>
+
+<section class="ad" id="ad" aria-label="From the kitchen">
+  <div class="ad-stage">
+    <article class="scene s-basil">
+      <div class="scene-photo"><img src="assets/calzone.jpg" alt="Golden baked calzone dusted with cheese"></div>
+      <div class="scene-copy">
+        <h2>Folded. Stuffed. Baked.</h2>
+        <p class="scene-price">₱220</p>
+        <p>Calzones start here. Made by hand after you order.</p>
+        <a class="btn btn-big" href="#order" data-item="1 calzone, filling: ">Order a calzone</a>
+      </div>
+    </article>
+    <article class="scene s-cheese">
+      <div class="scene-photo"><img src="assets/creamy-pasta-tray.jpg" alt="Party tray of creamy pasta with bacon, mushrooms and parsley"></div>
+      <div class="scene-copy">
+        <h2>Pasta by the kilo</h2>
+        <p class="scene-price">₱1,800</p>
+        <p>A 1 kg tray is good for 12 to 15 people.</p>
+        <a class="btn btn-big" href="#order" data-item="1 kg pasta tray (₱1,800), flavor: ">Order a pasta tray</a>
+      </div>
+    </article>
+    <article class="scene s-tomato">
+      <div class="scene-photo"><img src="assets/pancit.jpg" alt="Pancit with chicken, cabbage and calamansi"></div>
+      <div class="scene-copy">
+        <h2>Pancit for long life</h2>
+        <p class="scene-price">₱1,200</p>
+        <p>One tray of bihon, because it isn’t a birthday without it.</p>
+        <a class="btn btn-big" href="#order" data-item="1 tray Pancit Bihon (₱1,200)">Order pancit</a>
+      </div>
+    </article>
+    <article class="scene s-ube">
+      <div class="scene-photo"><img src="assets/halo-halo.jpg" alt="Glasses of halo-halo topped with ube ice cream and leche flan"></div>
+      <div class="scene-copy">
+        <h2>Save room for <span class="nowrap">halo-halo</span></h2>
+        <p>Ube on top, ice all the way down. Message us for today’s price.</p>
+        <a class="btn btn-big" href="#order" data-item="Halo-halo, how many: ">Ask for halo-halo</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <h2>The pizza menu</h2>
+    <p>Regular, thin or stuffed crust. Every pizza and calzone is handmade when you order it, so give us 20 to 30 minutes.</p>
+  </div>
+
+  <div class="menu-grid">
+    <div>
+      <h3>Flavors</h3>
+      <ul class="list">
+        <li><span>Jong’s Supreme Overload</span><b>+₱50</b></li>
+        <li data-photo="assets/creamy-spinach.jpg"><span>Creamy Spinach</span><b>+₱30</b></li>
+        <li><span>Scampi Shrimp and Tomatoes</span><b>+₱30</b></li>
+        <li><span>Pepperoni and Cream Cheese</span><b>+₱20</b></li>
+        <li><span>Hawaiian with a Twist</span></li>
+        <li><span>Larnovs Choice</span></li>
+        <li><span>Pepperoni</span></li>
+        <li><span>All Meat</span></li>
+        <li><span>LJ’s Vegetables Choice</span></li>
+        <li><span>Tuna or Pork, Meat and Mushroom</span></li>
+        <li><span>Bacon and Onion</span></li>
+        <li><span>BBQ Popcorn Chicken</span></li>
+        <li><span>Ham and Cheese</span></li>
+        <li><span>Only Cheese</span></li>
+        <li><span>Tomato and Basil</span></li>
+      </ul>
+      <p class="fine">Flavors without a price cost nothing extra.</p>
+    </div>
+
+    <div class="menu-side">
+      <h3>Sizes</h3>
+      <ul class="list">
+        <li><span>Small <small>8 slices</small></span><b>₱250</b></li>
+        <li><span>Family <small>16 slices</small></span><b>₱420</b></li>
+        <li><span>Tropa <small>24 slices</small></span><b>₱520</b></li>
+        <li><span>XL <small>96 slices</small></span><b>₱1,350</b></li>
+        <li data-photo="assets/party-pizza.jpg"><span>Party <small>120 slices</small></span><b>₱1,900</b></li>
+      </ul>
+      <h3>Volcano Cheese Pizza</h3>
+      <ul class="list">
+        <li><span>Medium</span><b>₱399</b></li>
+        <li><span>Family</span><b>₱499</b></li>
+        <li><span>Tropa</span><b>₱599</b></li>
+      </ul>
+      <h3>Extras</h3>
+      <ul class="list">
+        <li><span>Cheese-stuffed crust</span><b>+₱80</b></li>
+        <li><span>Extra cheese</span><b>+₱100</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="calzone">
+    <span class="photo"><img src="assets/calzone.jpg" alt="Golden baked calzone dusted with cheese" width="521" height="711" loading="lazy"></span>
+    <div>
+      <h2>Calzones</h2>
+      <ul class="list">
+        <li><span>Pepperoni and Cream Cheese</span><b>₱250</b></li>
+        <li><span>Ham and Cheese</span><b>₱220</b></li>
+        <li><span>Only Cheese</span><b>₱220</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="kitchen" aria-labelledby="kitchen-h">
+  <div class="kitchen-head">
+    <h2 id="kitchen-h">Not only pizza</h2>
+    <p>Steak, wraps, nachos and something cold after. Message us for what’s cooking today and the price.</p>
+  </div>
+  <div class="plates">
+    <figure class="p-steak"><span class="photo"><img src="assets/steak.jpg" alt="Grilled steak with herbs, gravy and a fresh salad" loading="lazy"></span><figcaption>Steak with salad and gravy</figcaption></figure>
+    <figure><span class="photo"><img src="assets/nachos.jpg" alt="Cheese nachos with a cup of cheese dip" loading="lazy"></span><figcaption>Cheese nachos</figcaption></figure>
+    <figure><span class="photo"><img src="assets/wrap.jpg" alt="Salad wrap cut in half, served with dip" loading="lazy"></span><figcaption>Salad wrap</figcaption></figure>
+    <figure><span class="photo"><img src="assets/halo-halo.jpg" alt="Glasses of halo-halo topped with ube ice cream and leche flan" loading="lazy"></span><figcaption>Halo-halo</figcaption></figure>
+    <figure><span class="photo"><img src="assets/mango-dessert.jpg" alt="Two glasses of mais con yelo on a wooden table" loading="lazy"></span><figcaption>Mais con yelo</figcaption></figure>
+  </div>
+</section>
+
+<section class="party" id="party">
+  <div class="party-top">
+    <div>
+      <h2 class="fill" data-text="Feed the whole barkada">Feed the whole barkada</h2>
+      <p>Trays and packages for birthdays, meetings and family Sundays.</p>
+    </div>
+  </div>
+
+  <div class="packages">
+    <article>
+      <h3>Package 1</h3>
+      <p class="price">₱4,700</p>
+      <p>2 Tropa pizzas (Hawaiian and Pepperoni), 1 kg pasta, 1 tray deconstructed chicken, 1 tray garden salad, 2 mojos and 1.5 L softdrinks.</p>
+      <a class="btn btn-yellow" href="#order" data-item="Party Package 1 (₱4,700)">Order Package 1</a>
+    </article>
+    <article>
+      <h3>Package 2</h3>
+      <p class="price">₱3,890</p>
+      <p>2 Family pizzas (Hawaiian and Pepperoni), ½ kg pasta, 1 tray deconstructed chicken, 1 tray garden salad and 1.5 L softdrinks.</p>
+      <a class="btn btn-yellow" href="#order" data-item="Party Package 2 (₱3,890)">Order Package 2</a>
+    </article>
+    <article>
+      <h3>Birthdays and events</h3>
+      <ul class="list">
+        <li><span>50 to 60 guests</span><b>₱11,500</b></li>
+        <li><span>70 to 90 guests</span><b>₱15,500</b></li>
+        <li><span>90 to 120 guests</span><b>₱20,500</b></li>
+      </ul>
+      <a class="btn btn-yellow" href="#order" data-item="Event package">Plan an event</a>
+    </article>
+  </div>
+
+  <div class="trays">
+    <div class="tray-photos">
+      <span class="photo"><img src="assets/creamy-pasta-tray.jpg" alt="Party tray of creamy pasta topped with bacon, mushrooms and parsley" loading="lazy"></span>
+      <span class="photo"><img src="assets/pancit.jpg" alt="Bowl of pancit with chicken, cabbage and calamansi" loading="lazy"></span>
+    </div>
+    <div class="tray-lists">
+      <div>
+        <h3>Pasta trays</h3>
+        <ul class="list">
+          <li data-photo="assets/creamy-pasta-tray.jpg"><span>½ kg <small>good for 8 to 10</small></span><b>₱980</b></li>
+          <li><span>1 kg <small>good for 12 to 15</small></span><b>₱1,800</b></li>
+        </ul>
+        <p class="choices">Buffalo Chicken, Creamy Carbonara, Grilled Chicken Alfredo, Chicken Parmigiana, Meatballs Spaghetti or Seafood Aglio Olio. Add ₱20 for Garlic Butter Shrimp, Tex Mex, Seafood Marinara, Garlic Chicken or Steak and Shrimp.</p>
+      </div>
+      <div>
+        <h3>Chicken and tacos</h3>
+        <ul class="list">
+          <li><span>Deconstructed Chicken <small>25 pcs</small></span><b>₱1,200</b></li>
+          <li><span>Chicken Fingers <small>25 pcs</small></span><b>₱1,000</b></li>
+          <li><span>Chicken or Pork Tacos <small>10 pcs</small></span><b>₱900</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pancit</h3>
+        <ul class="list">
+          <li data-photo="assets/pancit.jpg"><span>Bihon</span><b>₱1,200</b></li>
+          <li><span>Canton</span><b>₱1,400</b></li>
+          <li><span>Mixed Canton and Bihon</span><b>₱1,500</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Salad trays</h3>
+        <ul class="list">
+          <li><span>Jong’s Signature</span><b>₱980</b></li>
+          <li><span>Grilled Chicken Caesar</span><b>₱950</b></li>
+          <li><span>Grilled Chicken</span><b>₱900</b></li>
+          <li><span>Garden</span><b>₱850</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chef">
+  <img src="assets/logo.webp" alt="Jong’s Pizza House logo: Chef Jong in a red chef’s jacket, established August 2020" loading="lazy">
+  <div>
+    <h2>Quality crust that you can trust</h2>
+    <p>Chef Jong opened in August 2020 with that promise printed around his logo. The dough is still made by hand, and nothing goes in the oven until you ask for it.</p>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="order-head">
+    <h2>Order on Messenger</h2>
+    <p>Fill this in and we’ll write the message for you. Paste it into our chat and we’ll confirm your order and the total there.</p>
+  </div>
+  <form id="orderForm">
+    <div class="fields">
+      <label class="wide">What would you like?
+        <textarea name="items" rows="3" required placeholder="1 Family Creamy Spinach, thin crust"></textarea>
+      </label>
+      <label>How do you want it?
+        <select name="how"><option>Takeout</option><option>Delivery</option><option>Dine-in</option></select>
+      </label>
+      <label>Name
+        <input name="name" autocomplete="name" required>
+      </label>
+      <label>Date
+        <input type="date" name="date">
+      </label>
+      <label>Time
+        <input type="time" name="time">
+      </label>
+    </div>
+    <div class="message">
+      <h3>Your message</h3>
+      <p id="preview"></p>
+      <noscript><p><a href="https://m.me/JongsPizza">Message us your order on Messenger</a></p></noscript>
+      <button class="btn btn-red btn-big" type="submit">Copy and open Messenger <svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3l20 9-20 9 4-9z"/></svg></button>
+      <p class="status" role="status" id="orderStatus"></p>
+    </div>
+  </form>
+</section>
+
+<section class="visit" id="visit">
+  <h2 class="fill" data-text="Nothing brings people together like good food">Nothing brings people together like good food</h2>
+  <div class="visit-grid">
+    <address>Purok Ilaya 1, Barangay Bacong<br>Infanta, Quezon 4336</address>
+    <p>Dine in, take out or delivery. Message us for today’s opening hours.</p>
+    <p class="visit-links">
+      <a class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&query=Jong%27s+Pizza+House+Bacong+Infanta+Quezon" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn btn-line" href="https://www.facebook.com/JongsPizza" target="_blank" rel="noopener">See our Facebook page</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year">2026</span> Jong’s Pizza House, Infanta</p>
+  <p>Prices may change. We confirm your total in chat.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
